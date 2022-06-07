@@ -170,7 +170,7 @@ ggplot(metadata, aes(covariate, outcome)) +
   labs(title = "The simulated covariate correlates with the outcome") + 
   theme_light()
 ```
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/scatter.png" width="50%" height="50%">
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/scatter.png" width="65%" height="65%">
 
 We can use the function `anpan::plot_outcome_tree()` to visually inspect
 the tree and confirm that it also appears related to the outcome. The
