@@ -52,11 +52,11 @@ models that account for phylogenetic structure. For a PGLMM with a
 simple linear regression as the base model, the model structure is as
 follows:
 
-*y* = *X**β* + (1\|leaf) + *ϵ*
+y = Xβ + (1\|leaf) + ϵ
 
-(1\|leaf) ∼ MVNormal(0,*σ*<sub>*p*</sub><sup>2</sup>*Ω*)
+(1\|leaf) ∼ MVNormal(0,σ<sub>phylo</sub><sup>2</sup>Ω)
 
-*ϵ* ∼ Normal(0,*σ*<sub>*R*</sub><sup>2</sup>)
+ϵ ∼ Normal(0,σ<sub>resid</sub><sup>2</sup>)
 
 The outcome *y* is modeled as a function of some familiar terms:
 covariates *X*, coefficients *β*, and residual noise *ϵ*. The key
