@@ -170,8 +170,7 @@ ggplot(metadata, aes(covariate, outcome)) +
   labs(title = "The simulated covariate correlates with the outcome") + 
   theme_light()
 ```
-
-![](C:/Users/aghazi/AppData/Local/Temp/RtmpWUkigk/preview-c9c45501906.dir/anpan_tutorial_files/figure-markdown_github/unnamed-chunk-7-1.png)
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/scatter.png" width="50%" height="50%">
 
 We can use the function `anpan::plot_outcome_tree()` to visually inspect
 the tree and confirm that it also appears related to the outcome. The
@@ -184,7 +183,7 @@ plot_outcome_tree(tr,
                   outcome    = "outcome")
 ```
 
-<img src="C:/Users/aghazi/AppData/Local/Temp/RtmpWUkigk/preview-c9c45501906.dir/anpan_tutorial_files/figure-markdown_github/unnamed-chunk-8-1.png" width="120%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree1.png" width="50%" />
 
 You can sort of see by eye that the phylogeny correlates with the
 outcome. The middle clade is generally brighter, and close neighbors
@@ -219,7 +218,7 @@ result = anpan_pglmm(meta_file      = metadata,
                      show_plot_tree = FALSE)
 ```
 
-<img src="C:/Users/aghazi/AppData/Local/Temp/RtmpWUkigk/preview-c9c45501906.dir/anpan_tutorial_files/figure-markdown_github/unnamed-chunk-9-1.png" width="120%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/cmat.png" width="50%" />
 
 Aside from fitting the model, this command prints a plot (and a lot of
 console output with messages about the progression of the MCMC sampler).
@@ -258,7 +257,7 @@ plot_tree_with_post(tr,
                     labels     = metadata$sample_id)
 ```
 
-<img src="C:/Users/aghazi/AppData/Local/Temp/RtmpWUkigk/preview-c9c45501906.dir/anpan_tutorial_files/figure-markdown_github/unnamed-chunk-11-1.png" width="120%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree2.png" width="60%" />
 
 You can see that the model fit confirms what we observed visually
 earlier: the phylogenetic effect generally shifts the outcome up in the
@@ -345,7 +344,7 @@ post_summary[-c(4:113),] |>
   theme_light()
 ```
 
-<img src="C:/Users/aghazi/AppData/Local/Temp/RtmpWUkigk/preview-c9c45501906.dir/anpan_tutorial_files/figure-markdown_github/unnamed-chunk-12-1.png" width="120%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/post.png" width="50%" />
 
 Most of the phylogenetic effects are cut from the plot for the sake of
 visibility. We can see that the posterior mean for beta\[1\] (the effect
@@ -369,7 +368,8 @@ anpan::plot_tree_with_post_pred(tree_file  = tr,
                                 verbose    = FALSE)
 ```
 
-<img src="C:/Users/aghazi/AppData/Local/Temp/RtmpWUkigk/preview-c9c45501906.dir/anpan_tutorial_files/figure-markdown_github/unnamed-chunk-13-1.png" width="120%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/post_pred.png" width="50%" />
+
 So when observations (the colored dots) are held out, the posterior
 predictive distribution for each leaf (the boxplots) generally capture
 the true value, showing that our model generally fits the data well.
@@ -395,7 +395,7 @@ result$model_input |>
   theme_light()
 ```
 
-![](C:/Users/aghazi/AppData/Local/Temp/RtmpWUkigk/preview-c9c45501906.dir/anpan_tutorial_files/figure-markdown_github/unnamed-chunk-14-1.png)
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/lines.png" width="50%" />
 
 You can see that there’s a bit more uncertainty in the slope and
 intercept than you might expect. This is because the model has to assess
