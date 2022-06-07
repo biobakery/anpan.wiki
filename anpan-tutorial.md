@@ -80,7 +80,7 @@ pair would show low correlation. By numerically quantifying the “higher
 inter-leaf distance → lower correlation” principle, we can repeat this
 process for every possible pair of leaves to fill out *Ω*.
 
-![](C:/Users/aghazi/anpan/vignettes/leaf_pairs.PNG)
+![](https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/leaf_pairs.PNG)
 
 ## Simulate data
 
