@@ -183,7 +183,7 @@ plot_outcome_tree(tr,
                   outcome    = "outcome")
 ```
 
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree1.png" width="50%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree1.png" width="75%" />
 
 You can sort of see by eye that the phylogeny correlates with the
 outcome. The middle clade is generally brighter, and close neighbors
@@ -218,7 +218,7 @@ result = anpan_pglmm(meta_file      = metadata,
                      show_plot_tree = FALSE)
 ```
 
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/cmat.png" width="50%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/cmat.png" width="65%" />
 
 Aside from fitting the model, this command prints a plot (and a lot of
 console output with messages about the progression of the MCMC sampler).
@@ -257,7 +257,7 @@ plot_tree_with_post(tr,
                     labels     = metadata$sample_id)
 ```
 
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree2.png" width="60%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree2.png" width="75%" />
 
 You can see that the model fit confirms what we observed visually
 earlier: the phylogenetic effect generally shifts the outcome up in the
@@ -344,7 +344,7 @@ post_summary[-c(4:113),] |>
   theme_light()
 ```
 
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/post.png" width="50%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/post.png" width="65%" />
 
 Most of the phylogenetic effects are cut from the plot for the sake of
 visibility. We can see that the posterior mean for beta\[1\] (the effect
@@ -368,7 +368,7 @@ anpan::plot_tree_with_post_pred(tree_file  = tr,
                                 verbose    = FALSE)
 ```
 
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/post_pred.png" width="50%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/post_pred.png" width="75%" />
 
 So when observations (the colored dots) are held out, the posterior
 predictive distribution for each leaf (the boxplots) generally capture
@@ -395,7 +395,7 @@ result$model_input |>
   theme_light()
 ```
 
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/lines.png" width="50%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/lines.png" width="65%" />
 
 You can see that there’s a bit more uncertainty in the slope and
 intercept than you might expect. This is because the model has to assess
