@@ -183,7 +183,7 @@ plot_outcome_tree(tr,
                   outcome    = "outcome")
 ```
 
-<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree1.png" width="75%" />
+<img src="https://raw.githubusercontent.com/biobakery/anpan/main/vignettes/vignette_figs/tree1.png" width="100%" />
 
 You can sort of see by eye that the phylogeny correlates with the
 outcome. The middle clade is generally brighter, and close neighbors
